@@ -12,7 +12,7 @@ export default function TestimonialsSection() {
     >
       <div className="container">
         <div className="section-heading-center">
-          <div className="section-pill pill-dark-gold">
+          <div className="section-pill pill-dark-emerald">
             <MessageSquareQuote size={14} aria-hidden="true" />
             <span>Client Voices</span>
           </div>

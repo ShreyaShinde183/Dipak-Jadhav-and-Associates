@@ -23,7 +23,7 @@ export default function AboutSection({ onBookConsultation }) {
     >
       <div className="container">
         <div className="section-heading-center">
-          <div className="section-pill pill-amber">
+          <div className="section-pill pill-emerald">
             <Sparkles size={14} aria-hidden="true" />
             <span>The {FIRM_INFO.displayName} Edge</span>
           </div>

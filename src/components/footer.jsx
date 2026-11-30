@@ -48,7 +48,7 @@ export default function Footer({ onOpenCalendar }) {
                 gap: '0.35rem',
               }}
             >
-              <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', color: '#facc15', fontWeight: 700 }}>
+              <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', color: '#34d399', fontWeight: 700 }}>
                 <ShieldCheck size={15} aria-hidden="true" />
                 <span>{FIRM_INFO.icaiReg}</span>
               </div>
@@ -83,7 +83,7 @@ export default function Footer({ onOpenCalendar }) {
                     background: 'transparent',
                     border: 0,
                     padding: 0,
-                    color: '#fde047',
+                    color: '#6ee7b7',
                     font: 'inherit',
                     fontWeight: 600,
                     cursor: 'pointer',
@@ -102,18 +102,18 @@ export default function Footer({ onOpenCalendar }) {
             <h2 className="footer-heading">Head Office (Pune)</h2>
             <div style={{ display: 'grid', gap: '0.7rem', fontSize: '0.82rem', color: '#cbd5e1' }}>
               <div style={{ display: 'flex', gap: '0.55rem', alignItems: 'start' }}>
-                <MapPin size={16} aria-hidden="true" color="#facc15" style={{ flexShrink: 0, marginBlockStart: '0.15rem' }} />
+                <MapPin size={16} aria-hidden="true" color="#34d399" style={{ flexShrink: 0, marginBlockStart: '0.15rem' }} />
                 <span>{FIRM_INFO.headOfficeAddress}</span>
               </div>
               <div style={{ display: 'flex', gap: '0.55rem', alignItems: 'center' }}>
-                <Phone size={15} aria-hidden="true" color="#facc15" />
+                <Phone size={15} aria-hidden="true" color="#34d399" />
                 <a href={FIRM_INFO.phoneHref} style={{ textDecoration: 'none' }}>{FIRM_INFO.phone}</a>
               </div>
               <div style={{ display: 'flex', gap: '0.55rem', alignItems: 'center' }}>
-                <Mail size={15} aria-hidden="true" color="#facc15" />
+                <Mail size={15} aria-hidden="true" color="#34d399" />
                 <a href={`mailto:${FIRM_INFO.email}`} style={{ textDecoration: 'none' }}>{FIRM_INFO.email}</a>
               </div>
-              <div style={{ display: 'flex', gap: '0.55rem', alignItems: 'center', color: '#fde047', fontWeight: 600 }}>
+              <div style={{ display: 'flex', gap: '0.55rem', alignItems: 'center', color: '#6ee7b7', fontWeight: 600 }}>
                 <Clock size={15} aria-hidden="true" />
                 <span>{FIRM_INFO.hours}</span>
               </div>
@@ -125,7 +125,7 @@ export default function Footer({ onOpenCalendar }) {
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: '0.3rem',
-                  color: '#facc15',
+                  color: '#93c5fd',
                   fontWeight: 700,
                   textDecoration: 'none',
                 }}

@@ -3,7 +3,7 @@ import { FIRM_INFO, HERO_TRUST_ITEMS } from '../data/consultancyData';
 
 const TRUST_META = {
   icai: { Icon: ShieldCheck, cls: 'trust-icon-blue' },
-  confidential: { Icon: LockKeyhole, cls: 'trust-icon-amber' },
+  confidential: { Icon: LockKeyhole, cls: 'trust-icon-emerald' },
   udin: { Icon: FileCheck2, cls: 'trust-icon-emerald' },
   'ca-led': { Icon: Award, cls: 'trust-icon-navy' },
 };
@@ -34,11 +34,11 @@ export default function HeroSection({ onBookConsultation }) {
             <span className="status-dot" aria-hidden="true" />
             <span className="hero-pill-navy">CHARTERED ACCOUNTANTS</span>
             <span aria-hidden="true">|</span>
-            <span className="hero-pill-gold">TAX</span>
+            <span className="hero-pill-emerald">TAX</span>
             <span aria-hidden="true">•</span>
-            <span className="hero-pill-gold">AUDIT</span>
+            <span className="hero-pill-emerald">AUDIT</span>
             <span aria-hidden="true">•</span>
-            <span className="hero-pill-gold">ADVISORY</span>
+            <span className="hero-pill-emerald">ADVISORY</span>
           </div>
 
           <h1 id="main-heading" tabIndex={-1}>
@@ -46,7 +46,7 @@ export default function HeroSection({ onBookConsultation }) {
             <br />
             Practical Solutions.
             <br />
-            <span className="gold-gradient-text">Reliable Advisory.</span>
+            <span className="accent-gradient-text">Reliable Advisory.</span>
           </h1>
 
           <p className="hero-lead-strong">
@@ -63,7 +63,7 @@ export default function HeroSection({ onBookConsultation }) {
           <div className="hero-actions">
             <button
               type="button"
-              className="btn btn-gold-cta"
+              className="btn btn-accent-cta"
               onClick={() => onBookConsultation()}
             >
               <CalendarCheck size={17} aria-hidden="true" />

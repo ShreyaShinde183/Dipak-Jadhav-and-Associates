@@ -98,7 +98,7 @@ export default function IndustriesSection({ onBookConsultation }) {
 
             <button
               type="button"
-              className="btn btn-gold-nav"
+              className="btn btn-accent-nav"
               onClick={() =>
                 onBookConsultation(`Industry Advisory: ${activeIndustry.name}`)
               }

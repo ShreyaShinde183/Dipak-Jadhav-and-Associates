@@ -104,7 +104,7 @@ export default function TaxCalendarDialog({ isOpen, onClose, onBookConsultation 
 
         <button
           type="button"
-          className="btn btn-gold-cta"
+          className="btn btn-accent-cta"
           onClick={() => {
             dialogRef.current?.close('consult');
             onBookConsultation('Comprehensive GST Compliance & Advisory');

@@ -12,7 +12,7 @@ const NAV_ITEMS = [
 ];
 
 /**
- * Primary navigation bar with framed CA emblem, gold CTA button, and
+ * Primary navigation bar with framed CA emblem, blue-to-emerald CTA button, and
  * accessible native <dialog> scroll-snap drawer for mobile viewports.
  */
 export default function Navbar({ onBookConsultation }) {
@@ -151,7 +151,7 @@ export default function Navbar({ onBookConsultation }) {
 
         <button
           type="button"
-          className="btn btn-gold-nav"
+          className="btn btn-accent-nav"
           onClick={() => onBookConsultation()}
         >
           <CalendarCheck size={15} aria-hidden="true" />
@@ -213,7 +213,7 @@ export default function Navbar({ onBookConsultation }) {
 
             <button
               type="button"
-              className="btn btn-gold-cta"
+              className="btn btn-accent-cta"
               onClick={handleMobileConsult}
             >
               <CalendarCheck size={17} aria-hidden="true" />
