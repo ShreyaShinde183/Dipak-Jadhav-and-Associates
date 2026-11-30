@@ -1,11 +1,10 @@
 import { useEffect, useState } from 'react';
-import TopBar from './topbar';
 import Navbar from './navbar';
 
 /**
- * Sticky site header combining skip link, dark top utility bar, and crisp white navbar.
+ * Sticky site header combining skip link and crisp white navigation bar.
  */
-export default function Header({ onBookConsultation, onOpenCalendar }) {
+export default function Header({ onBookConsultation }) {
   const [isScrolled, setIsScrolled] = useState(false);
 
   useEffect(() => {
@@ -22,7 +21,6 @@ export default function Header({ onBookConsultation, onOpenCalendar }) {
       <a href="#main-heading" className="skip-link visually-hidden">
         Skip to main content
       </a>
-      <TopBar onOpenCalendar={onOpenCalendar} />
       <Navbar onBookConsultation={onBookConsultation} />
     </header>
   );

@@ -386,27 +386,6 @@ export const ENGAGEMENT_STEPS = [
   },
 ];
 
-export const TESTIMONIALS = [
-  {
-    quote:
-      'Dipak Jadhav & Associates transformed our entire GST compliance. Their monthly GSTR-2B reconciliation identified over ₹18 Lakhs in unclaimed ITC that our previous accountants had missed.',
-    author: 'Rajiv Deshpande',
-    role: 'Managing Director, Precision Auto Components Pvt. Ltd., Pune',
-  },
-  {
-    quote:
-      'Their Virtual CFO and direct tax advisory guided our software startup through DPIIT recognition, ESOP structuring, and clean investor due diligence with zero friction.',
-    author: 'Ananya Kulkarni',
-    role: 'Founder & CEO, CloudForge SaaS Labs, Pune',
-  },
-  {
-    quote:
-      'They handled our multi-year income tax scrutiny and statutory audit with exceptional technical rigor, protecting us from unwarranted additions and ensuring clean compliance.',
-    author: 'Suresh Patil',
-    role: 'Director, Sahyadri Agro & Allied Industries',
-  },
-];
-
 export const TAX_CALENDAR_ITEMS = [
   {
     due: '7th of Every Month',

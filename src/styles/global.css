@@ -173,13 +173,6 @@ a {
   background-size: 40px 40px;
 }
 
-.bg-financial-lines-dark {
-  background-image:
-    linear-gradient(0deg, rgb(255 255 255 / 0.06) 1px, transparent 0),
-    linear-gradient(90deg, rgb(255 255 255 / 0.06) 1px, transparent 0);
-  background-size: 40px 40px;
-}
-
 .accent-gradient-text {
   background: linear-gradient(135deg, #1e40af, #1d4ed8 48%, #047857);
   -webkit-background-clip: text;
@@ -223,12 +216,6 @@ a {
   background-color: var(--color-emerald-50);
   color: var(--color-emerald-800);
   border: 1px solid var(--color-emerald-200);
-}
-
-.pill-dark-emerald {
-  background-color: var(--color-slate-800);
-  color: var(--color-emerald-400);
-  border: 1px solid var(--color-slate-700);
 }
 
 .section-heading-center {
@@ -309,94 +296,6 @@ a {
   background-color: var(--color-blue-800);
 }
 
-/* TopBar */
-.topbar {
-  background-color: var(--color-slate-900);
-  color: var(--color-slate-200);
-  font-size: 0.78rem;
-  border-block-end: 1px solid var(--color-slate-800);
-}
-
-.topbar-inner {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: safe center;
-  justify-content: space-between;
-  gap: 0.5rem 1rem;
-  padding-block: 0.45rem;
-}
-
-.topbar-left,
-.topbar-right {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 1.25rem;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.topbar-item {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  color: var(--color-slate-300);
-}
-
-.topbar-location {
-  color: var(--color-emerald-400);
-  font-weight: 700;
-}
-
-.topbar-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  color: var(--color-slate-200);
-  text-decoration: none;
-  font-weight: 500;
-  min-block-size: 28px;
-}
-
-.topbar-link:hover {
-  color: #ffffff;
-  text-decoration: underline;
-}
-
-.topbar-pill-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  padding: 0.3rem 0.8rem;
-  border-radius: 999px;
-  font-size: 0.72rem;
-  font-weight: 700;
-  text-decoration: none;
-  border: 1px solid transparent;
-  cursor: pointer;
-  min-block-size: 30px;
-}
-
-.topbar-calendar-btn {
-  background: linear-gradient(to right, var(--color-blue-700), var(--color-blue-800));
-  color: #ffffff;
-  border-color: rgb(59 130 246 / 0.45);
-}
-
-.topbar-calendar-btn:hover {
-  filter: brightness(1.1);
-}
-
-.topbar-wa-btn {
-  background-color: #16803d;
-  color: #ffffff;
-}
-
-.topbar-wa-btn:hover {
-  background-color: #15803d;
-}
-
 .status-dot {
   inline-size: 0.5rem;
   block-size: 0.5rem;
@@ -424,7 +323,7 @@ a {
   align-items: safe center;
   justify-content: space-between;
   gap: 1rem;
-  padding-block: 0.75rem;
+  padding-block: 0.6rem;
 }
 
 .brand-link {
@@ -684,7 +583,7 @@ a {
 /* Hero Section (Light Architectural Office Banner + Bottom Trust Strip) */
 .hero {
   position: relative;
-  min-block-size: min(86dvh, 46rem);
+  min-block-size: clamp(26rem, 58dvh, 36rem);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -729,8 +628,7 @@ a {
 .hero-content-wrap {
   position: relative;
   z-index: 10;
-  padding-block: clamp(2.5rem, 6vw, 4.5rem);
-  margin-block: auto;
+  padding-block: clamp(1.25rem, 2.5vw, 2rem) clamp(1.75rem, 3.5vw, 2.5rem);
 }
 
 .hero-copy {
@@ -1382,57 +1280,6 @@ a {
   color: var(--color-slate-600);
 }
 
-/* Dark Client Voices / Testimonials Band */
-.testimonials-band {
-  position: relative;
-  background-color: var(--color-slate-900);
-  color: #ffffff;
-  padding-block: clamp(3.5rem, 6vw, 5.5rem);
-  overflow: clip;
-}
-
-.testimonials-band h2 {
-  color: #ffffff;
-}
-
-.testimonials-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
-  gap: 1.5rem;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.testimonial-card {
-  padding: 1.85rem;
-  border-radius: var(--radius-xl);
-  background-color: rgb(2 6 23 / 0.82);
-  border: 1px solid var(--color-slate-800);
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 1.25rem;
-}
-
-.testimonial-quote {
-  font-size: 0.9rem;
-  color: var(--color-slate-300);
-  font-style: italic;
-}
-
-.testimonial-author {
-  font-size: 0.9rem;
-  font-weight: 700;
-  color: #ffffff;
-}
-
-.testimonial-role {
-  font-size: 0.78rem;
-  color: var(--color-emerald-400);
-  margin-block-start: 0.15rem;
-}
-
 /* Contact & Consultation Section */
 .contact-grid {
   display: grid;
@@ -1732,7 +1579,6 @@ textarea.field-control {
   .industry-detail-panel,
   .calc-card,
   .workflow-card,
-  .testimonial-card,
   .form-card,
   .consult-dialog,
   .field-control {
